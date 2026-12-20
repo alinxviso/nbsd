@@ -26,7 +26,7 @@ RDEPEND="
 "
 
 BDEPEND="
-( dev-build/libtool ) || ( dev-build/slibtool )
+	dev-build/libtool
 	virtual/pkgconfig
 "
 

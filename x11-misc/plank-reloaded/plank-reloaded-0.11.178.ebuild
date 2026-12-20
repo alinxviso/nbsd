@@ -24,7 +24,7 @@ IUSE=""
 DEPEND="
 		app-accessibility/at-spi2-core
 		dev-libs/glib
-		dev-libs/libdbusmenu
+		dev-libs/libdbusmenu[gtk3]
 		dev-libs/libgee
 		gnome-base/gnome-menus
 		sys-libs/glibc
@@ -59,8 +59,21 @@ src_configure() {
 if [[ "${PV}" != 9999 ]]; then
 	MYMESONARGs="-Dproduction-release=true"
 fi
+#meson setup --prefix="/usr" build
 	meson_src_configure
 }
+
+# These are only explicitly called if something else is being changed, otherwise the function automatically calls them
+
+#src_compile() {
+#	meson_src_compile
+#	meson compile -C build
+#}
+
+#src_install() {
+#	meson_src_install
+#	meson install -C build
+#}
 
 pkg_postinst() {
 	/usr/bin/glib-compile-schemas '/usr/share/glib-2.0/schemas'

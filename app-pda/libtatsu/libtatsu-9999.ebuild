@@ -3,30 +3,27 @@
 
 EAPI=8
 
-#~ inherit autotools toolchain-funcs
+inherit autotools git-r3
 
-DESCRIPTION="Library handling the communication with Apple's Tatsu Signing Server (TSS)."
+DESCRIPTION="Library handling the communication with Apple's Tatsu Signing Server (TSS)"
 HOMEPAGE="https://www.libimobiledevice.org/"
 EGIT_REPO_URI="https://github.com/libimobiledevice/${PN}.git"
-EGIT_BRANCH="master"
 
-inherit autotools toolchain-funcs git-r3
-
-LICENSE="GPL-2+ LGPL-2.1+"
-KEYWORDS=""
+LICENSE="LGPL-2.1"
 SLOT="0"
+KEYWORDS=""
 
-BDEPEND="
-	virtual/pkgconfig
-	dev-build/autoconf
-	dev-build/automake
-	dev-build/libtool
+DEPEND="
 	>=app-pda/libplist-2.6.0
 	>=net-misc/curl-7.0
 "
+RDEPEND="${DEPEND}"
+BDEPEND="
+	dev-build/libtool 
+	virtual/pkgconfig
+"
 
 src_prepare() {
-	./autogen.sh
 	default
 	eautoreconf
 }

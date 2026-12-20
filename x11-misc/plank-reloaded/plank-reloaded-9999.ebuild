@@ -24,7 +24,7 @@ IUSE=""
 DEPEND="
 		app-accessibility/at-spi2-core
 		dev-libs/glib
-		dev-libs/libdbusmenu
+		dev-libs/libdbusmenu[gtk3]
 		dev-libs/libgee
 		gnome-base/gnome-menus
 		sys-libs/glibc
