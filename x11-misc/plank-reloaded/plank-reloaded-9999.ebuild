@@ -1,4 +1,4 @@
-# Copyright 2025 Gentoo Authors
+# Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 # Dependencies taken from https://aur.archlinux.org/packages/plank-reloaded-git
 
@@ -19,7 +19,6 @@ else
 fi
 LICENSE="GPL-3"
 SLOT="0"
-IUSE=""
 
 DEPEND="
 		app-accessibility/at-spi2-core
