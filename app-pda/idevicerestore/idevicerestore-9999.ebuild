@@ -1,33 +1,34 @@
-# Copyright 1999-2026 Gentoo Authors
+# Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=8
 
-inherit systemd udev git-r3
+inherit udev autotools git-r3
 
 DESCRIPTION="Restore/upgrade firmware of iOS devices"
 HOMEPAGE="https://libimobiledevice.org/"
 EGIT_REPO_URI="https://github.com/libimobiledevice/${PN}"
 KEYWORDS=""
-PROPERTIES="live"
-LICENSE="GPL-3"
+LICENSE="LGPL-3"
 SLOT="0"
 
 DEPEND="
-	acct-user/usbmux
-	>=app-pda/libimobiledevice-1.3.0:=
-	>=app-pda/libirecovery-1.1.0:=
-	>=app-pda/libplist-2.2:=
+	app-pda/libimobiledevice
+	app-pda/libirecovery
+	app-pda/libplist
 	app-pda/libtatsu
-	virtual/libusb:1=
+	virtual/libusb
 "
 
 RDEPEND="
-	${DEPEND}
+	app-pda/usbmuxd	
 	virtual/udev
 "
 
 BDEPEND="
 	virtual/pkgconfig
 "
-
+src_prepare() {
+	default
+	eautoreconf
+}
