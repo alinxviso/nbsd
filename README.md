@@ -11,8 +11,6 @@ i can't figure out how to do the dependency tarball for navidrome so just disabl
 ```
 app-pda/idevicerestore-9999::nbsd
 app-pda/libideviceactivation-9999::nbsd
-app-pda/libtatsu-9999::nbsd
-app-pda/libtatsu-1.2.0::nbsd
 dev-python/elevate-0.1.3::oiledmachine-repository, slightly revised by me
 x11-apps/ocs-url-9999::rion, fixed by me
 x11-libs/bamf-9999::edgets
