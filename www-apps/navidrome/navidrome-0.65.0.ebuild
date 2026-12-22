@@ -16,6 +16,7 @@ if [[ ${PV} == 9999 ]]; then
 	KEYWORDS=""
 else
 	SRC_URI="https://github.com/navidrome/navidrome/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
+#	SRC_URI+="https://github.com/alinxviso/${PN}-vendor-tarball/releases/download/v${PV}/${P}-vendor.tar.xz	"
 	KEYWORDS="~amd64"
 fi
 LICENSE="GPL-3"
