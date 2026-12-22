@@ -24,5 +24,4 @@ www-apps/navidrome-0.63.2::nbsd and onward
 ```
 ## TODO:
 - Add `USE=docs` to `x11-misc/plank-reloaded`
-- Create go dependency tarball for `www-apps/navidrome`
 - Maybe create versioned ebuilds for those only available as `-9999`
