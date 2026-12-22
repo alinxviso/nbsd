@@ -26,7 +26,7 @@ DEPEND="acct-user/navidrome
 		"
 RDEPEND="${DEPEND}
 media-video/ffmpeg"
-BDEPEND="dev-lang/go
+BDEPEND=">=dev-lang/go-1.26
 		>=net-libs/nodejs-24.1.0
 		virtual/zlib
 		"
@@ -52,8 +52,10 @@ src_install() {
 	fowners navidrome:navidrome /opt/navidrome
 	exeinto /opt/navidrome
 	doexe navidrome
+	dodir /etc/navidrome
 	insinto /opt/navidrome
 	doins release/linux/navidrome.toml
+	dosym /opt/navidrome/navidrome.toml /etc/navidrome/navidrome.toml
 	keepdir /var/lib/navidrome
 	fowners -R navidrome:navidrome /var/lib/navidrome
 	doinitd contrib/navidrome
@@ -62,5 +64,6 @@ src_install() {
 
 pkg_postinst() {
 	elog "You may want to first edit the default configuration located"
+	elog "at /etc/navidrome/navidrome.toml, or its canonical location"
 	elog "at /opt/navidrome/navidrome.toml."
 }

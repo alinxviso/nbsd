@@ -26,7 +26,7 @@ DEPEND="acct-user/navidrome
 		"
 RDEPEND="${DEPEND}
 media-video/ffmpeg"
-BDEPEND="dev-lang/go
+BDEPEND=">=dev-lang/go-1.26
 		>=net-libs/nodejs-24.1.0
 		virtual/zlib
 		"
