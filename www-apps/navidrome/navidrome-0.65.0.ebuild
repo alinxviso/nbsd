@@ -40,6 +40,7 @@ src_unpack() {
 fi
 
 src_configure() {
+	export GOFLAGS="${GOFLAGS} -buildvcs=false"
 	emake setup
 }
 
