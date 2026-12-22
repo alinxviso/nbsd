@@ -1,0 +1,15 @@
+BDEPEND=virtual/pkgconfig
+DEFINED_PHASES=install postinst prepare
+DEPEND=acct-user/navidrome acct-group/navidrome
+DESCRIPTION=Navidrome is a self-hosted, open source music server and streamer
+EAPI=8
+HOMEPAGE=https://www.navidrome.org https://github.com/navidrome/navidrome
+INHERIT=systemd
+KEYWORDS=~amd64 ~arm ~arm64
+LICENSE=GPL-3
+RDEPEND=acct-user/navidrome acct-group/navidrome media-video/ffmpeg !!www-apps/navidrome
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://raw.githubusercontent.com/navidrome/navidrome/v0.65.0/release/linux/navidrome.toml -> navidrome-bin-0.65.0-navidrome.toml https://raw.githubusercontent.com/navidrome/navidrome/v0.65.0/contrib/navidrome.service -> navidrome-bin-0.65.0-navidrome.service amd64? ( https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_amd64.tar.gz ) arm64? ( https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_arm64.tar.gz ) arm? ( https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_armv7.tar.gz )
+_eclasses_=toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	systemd	a964c0cbe818b5729da1dbfcee5be861
+_md5_=9f43a0ef2c8df103e717fa5da0ae6e1d
