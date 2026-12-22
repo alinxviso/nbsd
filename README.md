@@ -1,4 +1,6 @@
 # My gentoo overlay (stolen /j)
+Check out [zugaina](gpo.zugaina.org) to search for ebuilds from all official overlays!
+
 Personal overlay with ebuilds that I use that probably won't be updated in a good while, or are only available as 9999.
 I will also consider maintaining projects that aren't in any "official" repo/overlay.
 
